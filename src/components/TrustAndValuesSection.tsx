@@ -9,7 +9,7 @@ export default function TrustAndValuesSection() {
           <div className="lg:col-span-5 relative pb-12 sm:pb-16">
             <div className="relative rounded-[6px] overflow-hidden border border-border-hair bg-sand shadow-[0_20px_50px_-24px_rgba(15,23,42,0.22)]">
               <img
-                src="/images/about-desk.jpg"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/about-desk.jpg`}
                 alt="Finance professional annotating printed financial statements on an oak conference desk"
                 className="w-full aspect-[4/5] object-cover object-center block"
               />

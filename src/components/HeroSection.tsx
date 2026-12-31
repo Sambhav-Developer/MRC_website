@@ -72,7 +72,7 @@ export default function HeroSection() {
               {/* Crisp Corporate Photo */}
               <div className="relative rounded-[6px] overflow-hidden border border-border-hair bg-white shadow-[0_24px_60px_-24px_rgba(15,23,42,0.22)]">
                 <img
-                  src="/images/hero-office.jpg"
+                  src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/hero-office.jpg`}
                   alt="Chartered Accountants reviewing financial reports and laptop in a modern daylight office"
                   className="w-full aspect-[4/3] object-cover object-top block"
                 />

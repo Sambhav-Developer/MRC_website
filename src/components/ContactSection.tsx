@@ -61,7 +61,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
     >
       {/* Real Architectural Boardroom Background Photo */}
       <img
-        src="/images/contact-boardroom.jpg"
+        src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/contact-boardroom.jpg`}
         alt=""
         aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
